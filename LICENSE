@@ -1,0 +1,56 @@
+Sahara License 1.0
+
+Copyright (c) 2026 qqbot, Inc.
+
+qqbot, Inc. (the "Licensor") owns Sahara (the "Software"). These are the terms
+on which you may use it. By using, copying or distributing the Software, you
+accept them.
+
+1. What you may do
+
+You may use, copy, modify and distribute the Software, and works based on it,
+free of charge, for any purpose other than production use.
+
+You may also make production use of the Software, free of charge, for as long
+as you and your Affiliates together:
+
+  (a) had less than USD 1,000,000 of Annual Recurring Revenue in each of the
+      prior 12 months; and
+  (b) run no more than 5,000 Concurrent Running Sandboxes.
+
+Any other production use needs a commercial license from the Licensor. To ask
+for one, write to the Licensor through https://sahara.sh/docs/.
+
+2. What the terms mean
+
+"Affiliates" means entities that control you, that you control, or that are
+under common control with you.
+
+"Annual Recurring Revenue" means the annualized value of all recurring revenue
+of you and your Affiliates combined, from any source.
+
+"Concurrent Running Sandboxes" means the highest number of sandboxes running at
+the same time across every installation of the Software operated by or for you
+or your Affiliates, including through a service provider.
+
+3. Conditions
+
+Every copy of the Software that you distribute, modified or not, and every work
+based on it, must carry this license and stays under it. A copy that you
+modified must say so.
+
+This license gives you no right to the names, trademarks or logos of the
+Licensor or its affiliates.
+
+4. Ending
+
+If you break these terms, your rights under this license end. They end for
+every version of the Software.
+
+5. No warranty, and no liability
+
+TO THE EXTENT THE LAW ALLOWS, THE SOFTWARE COMES "AS IS", WITHOUT WARRANTY OR
+CONDITION OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. TO THE EXTENT THE LAW
+ALLOWS, THE LICENSOR IS NOT LIABLE FOR ANY DAMAGES THAT ARISE FROM THE SOFTWARE
+OR FROM THIS LICENSE, UNDER ANY LEGAL THEORY.
